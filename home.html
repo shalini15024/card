@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home page</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            background-image: url(bc.jpg);
+            background-size: cover;
+            overflow: none;
+            background-repeat: no-repeat;
+        }
+        .con{
+            height: auto;
+            width: 100%;
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap; 
+            margin-left: 20px;
+            /* transition: opacity 0.5; */
+        }
+        
+        .child{
+            height: 250px;
+            width: 270px;
+            border:1px outset rgb(117, 150, 160);
+            box-shadow: 2px 2px 5px 5px rgb(117, 150, 160);
+            border-radius: 0px 0px 30px 30px;
+            margin-top: 70px;
+            margin-left: 5px;
+            margin-bottom: -35px;
+            cursor: pointer;
+        }
+        .child:hover{
+            background-color: #d3f4f9;
+        }
+        .pp{
+            height: 250px;
+            width: 240px;
+            margin-left: 15px; 
+            background-size: cover;
+            border-radius: 0px 0px 20px 20px;
+            justify-content: center;
+            background-position: center;
+            position: relative;
+            z-index: 100;
+            transition: all 1.2s ease;
+        }
+         .child:hover .pp{
+         transform: translateY(-60px);
+         z-index: 0;
+         }
+        .pp img{
+            height: 205px;
+            width: 240px;
+            background-size: cover;
+            position: absolute;
+            margin-left: -2px;
+            border-radius: 0px 0px 20px 20px;
+            justify-content: center;
+            background-position: center;
+            background-repeat: no-repeat;
+            overflow: none;
+            object-fit: cover;
+            box-shadow: 0px 0px 2px 2px rgb(216, 238, 252);
+        }
+        #nam
+        {
+            text-align: center;
+            color: rgb(89, 93, 131);
+            font-size: 27px;
+            margin-top: -40px;
+            font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+        }
+        #date{
+            font-size: 19px;
+            margin-top: -90px;
+        }
+         #post{ 
+            font-size: 18px;
+            margin-top: 5px;
+         }
+         .info{
+            text-align: center;
+            color: rgb(89, 93, 131);
+            font-weight: bold;
+            position: relative;
+            bottom: 0;
+            z-index: 0; 
+         } 
+         h1{
+          color: rgb(1, 68, 193);
+          position: absolute;
+           margin-left: 500px;
+          margin-top: 10px;
+          text-decoration: underline;
+         }
+    </style>
+</head>
+<body>
+    <h1>Employee-Details </h1>
+     <div class="con">
+        <div class="child" id="con1">
+            <div class="pp" id="pic1">
+                <img src="pic1.jpeg" alt="">
+            </div>
+            
+            <p id="nam">Prerna Mittal</p>
+            <div class="info">
+            <p id="date">Join:- 15/02/2021</p>
+            <p id="post">post:- Junior Java Developer </p>
+            </div>
+        </div>
+        <div class="child" id="con2">
+            <div class="pp" id="pic2">
+                <img src="pic2.avif" alt="">
+            </div>
+            <p id="nam">Manisha Srivastav</p>
+            <div class="info">
+             <p id="date">Join:- 02/05/2021</p>
+            <p id="post">post:- Junior Dotnet Developer </p>
+            </div>
+        </div>
+        <div class="child" id="con3">
+            <div class="pp" id="pic3">
+                <img src="pic3.jpeg" alt="">
+            </div>
+            <p id="nam"> Saloni Pandey</p>
+            <div class="info">
+             <p id="date">Join:- 25/07/2022</p>
+            <p id="post">post:- Programming Analyst</p>
+            </div>
+        </div>
+        <div class="child" id="con4">
+            <div class="pp" id="pic4">
+                <img src="pic44.jpg" alt="">
+            </div>
+            <p id="nam">Shalini Singh</p>
+            <div class="info">
+             <p id="date">Join:- 17/04/2023</p>
+            <p id="post">post:- Software Specialist</p>
+            </div>
+        </div>
+        <div class="child" id="con5">
+            <div class="pp" id="pic5">
+                <img src="pic5.jpeg" alt="">
+            </div>
+            <p id="nam">Shruti Barnwal</p>
+            <div class="info">
+             <p id="date">Join:- 09/11/2023</p>
+            <p id="post">post:- C Developer</p>
+            </div>
+        </div>
+        <div class="child" id="con6">
+            <div class="pp" id="pic6">
+                <img src="pic6.jpg" alt="">
+            </div>
+            <p id="nam">khushi Kumari</p>
+            <div class="info">
+             <p id="date">Join:- 13/02/2024</p>
+            <p id="post">post:- Full Stack Engineer</p>
+            </div>
+        </div>
+        <div class="child" id="con7">
+            <div class="pp" id="pic7">
+                <img src="pic7.avif" alt="">
+            </div>
+            <p id="nam">Sneha gupta</p>
+            <div class="info">
+             <p id="date">Join:- 20/07/2024</p>
+            <p id="post">post:- Game Developer</p>
+            </div>
+        </div>
+        <div class="child" id="con1">
+            <div class="pp" id="pic8">
+                <img src="pic8.avif" alt="pic">
+            </div>
+            <p id="nam">Nidhi Singh</p>
+            <div class="info">
+             <p id="date">Join:- 01/03/2025</p>
+            <p id="post">post:- Unity Developer</p>
+            </div>
+        </div>
+    </div> 
